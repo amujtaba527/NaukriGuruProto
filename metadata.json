@@ -1,0 +1,7 @@
+{
+  "name": "Naukri Guru",
+  "description": "An AI-powered job portal that streamlines the hiring process. Recruiters post jobs, and candidates are guided through an automated process including CV analysis, skill-based tests, and a live conversational AI interview.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
